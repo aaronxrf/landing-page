@@ -1,11 +1,10 @@
 {
   "prices": {
-    "petrol": 1.534,
-    "diesel": 1.744,
-    "elec": 0.36
+    "petrol": 1.685,
+    "diesel": 1.896
   },
-  "source": "cenometrs.lv",
-  "timestamp": 1797191163,
-  "fallback": false,
-  "error": null
+  "source": "fuel-prices.eu",
+  "timestamp": 1797285854,
+  "fallback": true,
+  "error": "cenometrs.lv: HTTP Error 402: Payment Required; elec: HTTP Error 402: Payment Required"
 }
