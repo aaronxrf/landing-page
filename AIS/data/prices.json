@@ -2,10 +2,10 @@
   "prices": {
     "petrol": 1.454,
     "diesel": 1.594,
-    "elec": 0.36
+    "elec": 0.34
   },
   "source": "cenometrs.lv",
-  "timestamp": 1798634218,
+  "timestamp": 1798721698,
   "fallback": false,
   "error": null
 }
